@@ -1,0 +1,51 @@
+.result {
+  background-color: white;
+  width: 650px;
+  max-width: 100%;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.result h2 {
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.result h3 {
+  color: #1e3a8a;
+  margin-top: 20px;
+  margin-bottom: 12px;
+}
+
+.result p {
+  margin: 10px 0;
+}
+
+.day-card {
+  background-color: #f0f7ff;
+  padding: 18px;
+  margin: 15px 0;
+  border-radius: 8px;
+}
+
+.day-card h4 {
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+.result ul {
+  padding-left: 25px;
+}
+
+.result li {
+  margin: 10px 0;
+}
+
+.result hr {
+  margin: 20px 0;
+  border: 0;
+  border-top: 1px solid #ddd;
+}
